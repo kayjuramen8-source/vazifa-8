@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    text-transform: uppercase;
+    margin: 0 auto;
+    background-color: #FAF5EF;
+}
+
+.header {
+    display: flex;
+}
+
+.logo {
+    width: 20%;
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.head {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkgreen;
+    padding: 15px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    background-color: yellow;
+}
+
+.sect {
+    width: 33%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kk {
+    background-color: blue;
+}
+
+.gr {
+    background-color: gray;
+}
+
+.pi {
+    width: 34%;
+    background-color: pink;
+}
+
+.main {
+    display: flex;
+}
+
+.pcont {
+    width: 80%;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: green;
+}
+
+.side {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: darkolivegreen;
+}
+
+.content {
+    display: flex;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: deepskyblue;
+    padding: 10px;
+}
